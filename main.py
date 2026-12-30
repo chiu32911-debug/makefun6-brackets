@@ -1,7 +1,7 @@
 """Report per line whether its brackets are balanced and properly nested.
 
-Only the six characters ()[]{} count, wherever they stand. A line ends
-at a line feed and nowhere else, so the text is split on "\\n" alone.
+Only the six characters ()[]{} count, wherever they stand, even inside
+quotes or comments. A line ends at a line feed and nowhere else.
 """
 
 import os
